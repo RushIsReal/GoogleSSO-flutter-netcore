@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "NtvTMh6+pUFbeg2CdQvZqvxhHhNgCOFuJqLNvoVW12M=",
+  "Source": "SSOApi",
+  "BasePath": "_content/SSOApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
